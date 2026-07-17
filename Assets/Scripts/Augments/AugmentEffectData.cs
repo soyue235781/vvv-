@@ -14,4 +14,22 @@ public class AugmentEffectData
     public float Value => value;
     public int StatusStacks => Mathf.Max(1, statusStacks);
     public CombatTag RequiredTag => requiredTag;
+
+    public AugmentEffectData()
+    {
+    }
+
+    public AugmentEffectData(
+        AugmentEffectType effectType,
+        StatType statType,
+        float value,
+        int statusStacks,
+        CombatTag requiredTag)
+    {
+        this.effectType = effectType;
+        this.statType = statType;
+        this.value = value;
+        this.statusStacks = Mathf.Max(1, statusStacks);
+        this.requiredTag = requiredTag;
+    }
 }

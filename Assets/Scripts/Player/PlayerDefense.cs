@@ -16,7 +16,9 @@ public class PlayerDefense : MonoBehaviour
     private bool isRecovering;
     private Coroutine parryRoutine;
 
+    public event Action OnParryStarted;
     public event Action<DamageInfo> OnParrySuccess;
+    public event Action OnParryEnded;
     public bool IsParryActive => isParryActive;
 
     private void Awake()
@@ -69,11 +71,13 @@ public class PlayerDefense : MonoBehaviour
     {
         isRecovering = true;
         isParryActive = true;
+        OnParryStarted?.Invoke();
 
         float window = baseParryWindow * (stats != null ? stats.ParryWindowMultiplier : 1f);
         yield return new WaitForSeconds(window);
 
         isParryActive = false;
+        OnParryEnded?.Invoke();
         yield return new WaitForSeconds(parryRecovery);
 
         isRecovering = false;

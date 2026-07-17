@@ -1,0 +1,819 @@
+fileFormatVersion: 2
+guid: 9309309277fa6a64aba9058187ff215f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2883437771628768653
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_0
+  - first:
+      213: -7770009762032135173
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_1
+  - first:
+      213: 2206613482440546238
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_2
+  - first:
+      213: -7497167586636622968
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_3
+  - first:
+      213: -7712056652153869056
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_4
+  - first:
+      213: 4561710489391460024
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_5
+  - first:
+      213: -1112387514694343717
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_6
+  - first:
+      213: 3625407031824713313
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_7
+  - first:
+      213: 4646108193083757798
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_8
+  - first:
+      213: 19840120315699929
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_9
+  - first:
+      213: 4813004623258185165
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_10
+  - first:
+      213: -7498844472490351230
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_11
+  - first:
+      213: 2181991379856597775
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_12
+  - first:
+      213: -6806991605702725705
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_13
+  - first:
+      213: 5854023471241060548
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_14
+  - first:
+      213: 5516491096233801097
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_15
+  - first:
+      213: 1149763744714224668
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_16
+  - first:
+      213: 2975241841361987451
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_17
+  - first:
+      213: -2557793748059675193
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_18
+  - first:
+      213: 1588534944688536593
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_19
+  - first:
+      213: 826763737135259032
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_20
+  - first:
+      213: -4064836461895470882
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_21
+  - first:
+      213: 4885953012170065950
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_22
+  - first:
+      213: 7427440221285270053
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_23
+  - first:
+      213: -8197983037160510009
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_24
+  - first:
+      213: -2616675766799667430
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_25
+  - first:
+      213: 1401462758244734438
+    second: black_swordswoman_sprite_sheet_alpha_fixed (1)_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_0
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 789
+        width: 100
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8d60ed4067040820800000000000000
+      internalID: 2883437771628768653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 789
+        width: 104
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf3d1c8e9416b2490800000000000000
+      internalID: -7770009762032135173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_2
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 790
+        width: 91
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb7d47965477f9e10800000000000000
+      internalID: 2206613482440546238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_3
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 600
+        width: 140
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88393f83dc5b4f790800000000000000
+      internalID: -7497167586636622968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_4
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 600
+        width: 125
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d2ea8c55549f490800000000000000
+      internalID: -7712056652153869056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_5
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 602
+        width: 141
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bee95865837e4f30800000000000000
+      internalID: 4561710489391460024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_6
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 601
+        width: 129
+        height: 141
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd36016f2710090f0800000000000000
+      internalID: -1112387514694343717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_7
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 601
+        width: 140
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1668d1abc78005230800000000000000
+      internalID: 3625407031824713313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_8
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 602
+        width: 130
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e41ac419ca4a7040800000000000000
+      internalID: 4646108193083757798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_9
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 602
+        width: 136
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d2e7bbfb7c764000800000000000000
+      internalID: 19840120315699929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_10
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 421
+        width: 113
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcded97543a3bc240800000000000000
+      internalID: 4813004623258185165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_11
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 426
+        width: 127
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 285af4fcea0cee790800000000000000
+      internalID: -7498844472490351230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_12
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 438
+        width: 114
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03215b699df74e10800000000000000
+      internalID: 2181991379856597775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_13
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 425
+        width: 125
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bfe5091335b881a0800000000000000
+      internalID: -6806991605702725705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_14
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 421
+        width: 105
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c06f16c45bad3150800000000000000
+      internalID: 5854023471241060548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_15
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 236
+        width: 181
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 985fe95ac638e8c40800000000000000
+      internalID: 5516491096233801097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_16
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 386
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14705bb808c4ff00800000000000000
+      internalID: 1149763744714224668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_17
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 235
+        width: 124
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77a243f0be2a4920800000000000000
+      internalID: 2975241841361987451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_18
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 236
+        width: 148
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5203e4324e08cd0800000000000000
+      internalID: -2557793748059675193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_19
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 236
+        width: 163
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c7473ad1c9b0610800000000000000
+      internalID: 1588534944688536593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_20
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 331
+        width: 8
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d1f111d31497b00800000000000000
+      internalID: 826763737135259032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_21
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 236
+        width: 167
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed03aaa36ccc697c0800000000000000
+      internalID: -4064836461895470882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_22
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 303
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1885afa0646ec340800000000000000
+      internalID: 4885953012170065950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_23
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 39
+        width: 98
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 522482c6781931760800000000000000
+      internalID: 7427440221285270053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_24
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 39
+        width: 103
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cdae5bccd9ea3e80800000000000000
+      internalID: -8197983037160510009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_25
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 39
+        width: 176
+        height: 155
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f688bf043bfabd0800000000000000
+      internalID: -2616675766799667430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: black_swordswoman_sprite_sheet_alpha_fixed (1)_26
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 37
+        width: 98
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5dd1f04fef27310800000000000000
+      internalID: 1401462758244734438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 760bb3c7ae8c0db49a58a3015008284f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_0: 2883437771628768653
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_1: -7770009762032135173
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_10: 4813004623258185165
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_11: -7498844472490351230
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_12: 2181991379856597775
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_13: -6806991605702725705
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_14: 5854023471241060548
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_15: 5516491096233801097
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_16: 1149763744714224668
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_17: 2975241841361987451
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_18: -2557793748059675193
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_19: 1588534944688536593
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_2: 2206613482440546238
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_20: 826763737135259032
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_21: -4064836461895470882
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_22: 4885953012170065950
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_23: 7427440221285270053
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_24: -8197983037160510009
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_25: -2616675766799667430
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_26: 1401462758244734438
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_3: -7497167586636622968
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_4: -7712056652153869056
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_5: 4561710489391460024
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_6: -1112387514694343717
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_7: 3625407031824713313
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_8: 4646108193083757798
+      black_swordswoman_sprite_sheet_alpha_fixed (1)_9: 19840120315699929
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

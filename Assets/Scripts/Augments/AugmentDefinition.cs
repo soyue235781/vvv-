@@ -24,4 +24,30 @@ public class AugmentDefinition : ScriptableObject
     public IReadOnlyList<CombatTag> SecondaryTags => secondaryTags;
     public bool IsConstraintAugment => isConstraintAugment;
     public IReadOnlyList<AugmentEffectData> Effects => effects;
+
+    public void InitializeRuntime(
+        string id,
+        string name,
+        string details,
+        AugmentCategory augmentCategory,
+        params CombatTag[] tags)
+    {
+        augmentId = id;
+        displayName = name;
+        description = details;
+        category = augmentCategory;
+        rarity = AugmentRarity.Common;
+        primaryTags = tags != null ? new List<CombatTag>(tags) : new List<CombatTag>();
+        secondaryTags = new List<CombatTag>();
+        isConstraintAugment = false;
+        effects = new List<AugmentEffectData>();
+    }
+
+    public void AddRuntimeEffect(AugmentEffectData effect)
+    {
+        if (effect != null)
+        {
+            effects.Add(effect);
+        }
+    }
 }

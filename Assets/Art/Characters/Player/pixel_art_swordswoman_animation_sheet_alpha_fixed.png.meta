@@ -1,0 +1,793 @@
+fileFormatVersion: 2
+guid: 552d4e08953cb4047b15bea53b41bad2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8736586366566133209
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_0
+  - first:
+      213: -2096918550831336533
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_1
+  - first:
+      213: 8502039379440461024
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_2
+  - first:
+      213: -5160522925639726094
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_3
+  - first:
+      213: 6356567930809921710
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_4
+  - first:
+      213: -2409030925916385844
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_5
+  - first:
+      213: 4634729296390850487
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_6
+  - first:
+      213: 6482604789203669312
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_7
+  - first:
+      213: -4561489186652212812
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_8
+  - first:
+      213: -1143301254469533075
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_9
+  - first:
+      213: 5518825773870980840
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_10
+  - first:
+      213: 7784532491451226455
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_11
+  - first:
+      213: 5278675930805343202
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_12
+  - first:
+      213: 7872669570570732540
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_13
+  - first:
+      213: -1849011692660105873
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_14
+  - first:
+      213: -4017780121055422953
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_15
+  - first:
+      213: -3127952031566288053
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_16
+  - first:
+      213: -1179737002655951631
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_17
+  - first:
+      213: 7776322962964226101
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_18
+  - first:
+      213: -4429256642796409841
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_19
+  - first:
+      213: 462264957328867166
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_20
+  - first:
+      213: -61074435274681582
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_21
+  - first:
+      213: 626572379648755398
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_22
+  - first:
+      213: -8523927798340986475
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_23
+  - first:
+      213: 2297998366627008800
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_24
+  - first:
+      213: -3469508140811604905
+    second: pixel_art_swordswoman_animation_sheet_alpha_fixed_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_0
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 799
+        width: 156
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dde1b013079e3970800000000000000
+      internalID: 8736586366566133209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_1
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 799
+        width: 157
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba375ce10bf36e2e0800000000000000
+      internalID: -2096918550831336533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_2
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 799
+        width: 159
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e46ee515cf4df570800000000000000
+      internalID: 8502039379440461024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_3
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 799
+        width: 156
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb0cf1adb32268b0800000000000000
+      internalID: -5160522925639726094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_4
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 613
+        width: 122
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea0b092cad0173850800000000000000
+      internalID: 6356567930809921710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_5
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 629
+        width: 126
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccdc2dfe227619ed0800000000000000
+      internalID: -2409030925916385844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_6
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 629
+        width: 127
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b7097d3dbdd15040800000000000000
+      internalID: 4634729296390850487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_7
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 630
+        width: 113
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0411bbf95b6d6f950800000000000000
+      internalID: 6482604789203669312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_8
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 622
+        width: 114
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b13fc6a0c552b0c0800000000000000
+      internalID: -4561489186652212812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_9
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 621
+        width: 115
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62c518019d2220f0800000000000000
+      internalID: -1143301254469533075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_10
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 621
+        width: 115
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee99d42dcec69c40800000000000000
+      internalID: 5518825773870980840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_11
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 632
+        width: 115
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759df678e07380c60800000000000000
+      internalID: 7784532491451226455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_12
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 444
+        width: 106
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e39e0c9acf914940800000000000000
+      internalID: 5278675930805343202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_13
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 453
+        width: 108
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf345e36347514d60800000000000000
+      internalID: 7872669570570732540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_14
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 479
+        width: 102
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d537979adf656e0800000000000000
+      internalID: -1849011692660105873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_15
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 461
+        width: 105
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7169dda544afd38c0800000000000000
+      internalID: -4017780121055422953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_16
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 436
+        width: 112
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ba70c23384794d0800000000000000
+      internalID: -3127952031566288053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_17
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 251
+        width: 176
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4de44527bb0afe0800000000000000
+      internalID: -1179737002655951631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_18
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 250
+        width: 175
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 530223ab88c0beb60800000000000000
+      internalID: 7776322962964226101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_19
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 251
+        width: 157
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ca413fc8e1882c0800000000000000
+      internalID: -4429256642796409841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_20
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 248
+        width: 193
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5fb2bd878b4a6600800000000000000
+      internalID: 462264957328867166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_21
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 249
+        width: 172
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 213589cef15072ff0800000000000000
+      internalID: -61074435274681582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_22
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 55
+        width: 147
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c60903724802b800800000000000000
+      internalID: 626572379648755398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_23
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 55
+        width: 146
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 599dec044dce4b980800000000000000
+      internalID: -8523927798340986475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_24
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 55
+        width: 142
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0211b31d65124ef10800000000000000
+      internalID: 2297998366627008800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pixel_art_swordswoman_animation_sheet_alpha_fixed_25
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 55
+        width: 86
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75c29996ab4d9dfc0800000000000000
+      internalID: -3469508140811604905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_0: 8736586366566133209
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_1: -2096918550831336533
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_10: 5518825773870980840
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_11: 7784532491451226455
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_12: 5278675930805343202
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_13: 7872669570570732540
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_14: -1849011692660105873
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_15: -4017780121055422953
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_16: -3127952031566288053
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_17: -1179737002655951631
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_18: 7776322962964226101
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_19: -4429256642796409841
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_2: 8502039379440461024
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_20: 462264957328867166
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_21: -61074435274681582
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_22: 626572379648755398
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_23: -8523927798340986475
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_24: 2297998366627008800
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_25: -3469508140811604905
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_3: -5160522925639726094
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_4: 6356567930809921710
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_5: -2409030925916385844
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_6: 4634729296390850487
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_7: 6482604789203669312
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_8: -4561489186652212812
+      pixel_art_swordswoman_animation_sheet_alpha_fixed_9: -1143301254469533075
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

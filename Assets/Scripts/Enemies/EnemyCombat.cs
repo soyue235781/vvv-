@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -18,6 +19,10 @@ public class EnemyCombat : MonoBehaviour
 
     private bool isAttacking;
     private float nextAttackTime;
+
+    public event Action OnAttackStarted;
+    public event Action OnAttackActive;
+    public event Action OnAttackFinished;
 
     private void Awake()
     {
@@ -43,6 +48,7 @@ public class EnemyCombat : MonoBehaviour
     {
         isAttacking = true;
         nextAttackTime = Time.time + attackCooldown;
+        OnAttackStarted?.Invoke();
 
         yield return new WaitForSeconds(startupTime);
 
@@ -60,11 +66,13 @@ public class EnemyCombat : MonoBehaviour
             finalKnockback,
             new List<CombatTag>());
 
+        OnAttackActive?.Invoke();
         attackHitbox?.Activate(damageInfo);
         yield return new WaitForSeconds(activeTime);
         attackHitbox?.Deactivate();
 
         yield return new WaitForSeconds(recoveryTime);
         isAttacking = false;
+        OnAttackFinished?.Invoke();
     }
 }

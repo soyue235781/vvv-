@@ -8,6 +8,7 @@ public class PlayerController : MonoBehaviour
     public PlayerCombat Combat { get; private set; }
     public PlayerDefense Defense { get; private set; }
     public PlayerStats Stats { get; private set; }
+    public PlayerProgression Progression { get; private set; }
     public StatusEffectController StatusEffects { get; private set; }
     public AugmentManager Augments { get; private set; }
     public BuildTagTracker BuildTags { get; private set; }
@@ -19,6 +20,7 @@ public class PlayerController : MonoBehaviour
         Combat = GetComponent<PlayerCombat>();
         Defense = GetComponent<PlayerDefense>();
         Stats = GetComponent<PlayerStats>();
+        Progression = GetComponent<PlayerProgression>();
         StatusEffects = GetComponent<StatusEffectController>();
         Augments = GetComponent<AugmentManager>();
         BuildTags = GetComponent<BuildTagTracker>();

@@ -4,6 +4,8 @@ using UnityEngine;
 [DisallowMultipleComponent]
 public class EnemyStats : MonoBehaviour, IDamageable
 {
+    public static event Action<EnemyStats> OnAnyEnemyDied;
+
     [Header("Health")]
     [SerializeField] private float maxHealth = 35f;
     [SerializeField] private float currentHealth = 35f;
@@ -14,6 +16,9 @@ public class EnemyStats : MonoBehaviour, IDamageable
 
     [Header("Movement")]
     [SerializeField] private float moveSpeed = 3.2f;
+
+    [Header("Progression")]
+    [SerializeField] private int experienceReward = 20;
 
     [Header("Death")]
     [SerializeField] private bool destroyOnDeath = true;
@@ -31,6 +36,7 @@ public class EnemyStats : MonoBehaviour, IDamageable
     public float AttackPower => attackPower;
     public float Defense => defense;
     public float MoveSpeed => moveSpeed;
+    public int ExperienceReward => Mathf.Max(0, experienceReward);
 
     private void Awake()
     {
@@ -68,6 +74,7 @@ public class EnemyStats : MonoBehaviour, IDamageable
 
         IsDead = true;
         OnDied?.Invoke();
+        OnAnyEnemyDied?.Invoke(this);
         UnityEngine.Debug.Log($"{name} died.");
 
         if (destroyOnDeath)
